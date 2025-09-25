@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienes Raíces México - Promociona tu propiedad con resultados</title>
+    <meta name="description" content="Conectamos a propietarios, agentes y marcas con compradores en todo México a través de campañas digitales efectivas.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Montserrat para títulos, Inter para texto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Configuración de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF5722',
+                        dark: '#000000',
+                        gray: '#4A4A4A',
+                        light: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-dark bg-light">
+    <!-- Header/Navbar -->
+    <div id="header-component"></div>
+    
+    <!-- Side Navigation (Desktop Only) -->
+    <div id="sidenav-component"></div>
+    
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="py-8 md:py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <!-- Left Column - Copy -->
+                    <div class="md:text-left md:ml-8">
+                        <h1 class="font-heading font-bold text-4xl md:text-5xl mb-4">Promociona tu propiedad con resultados reales</h1>
+                        <p class="text-gray text-lg mb-8 md:text-justify">Conectamos a propietarios, agentes y marcas con compradores en todo México a través de campañas digitales efectivas.</p>
+                        <div class="flex flex-col sm:flex-row gap-4 md:justify-start">
+                            <a href="#" class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors text-center">Publicar ahora</a>
+                            <a href="servicios.html" class="border-2 border-dark text-dark px-6 py-3 rounded-md font-medium hover:bg-dark hover:text-light transition-colors text-center">Explorar Servicios</a>
+                        </div>
+                        
+                        <!-- Featured Orange Block -->
+                        <div class="mt-8 bg-primary text-white p-6 rounded-lg md:inline-block">
+                            <p class="text-xl font-bold">+10,000 propiedades promocionadas con éxito</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column - Image -->
+                    <div class="order-first md:order-last">
+                        <img src="img/edif_1.jpg" alt="Edificio moderno en México" class="w-full h-[400px] md:h-[400px] object-cover rounded-lg shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Services Section -->
+        <section class="py-12 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="font-heading font-bold text-3xl mb-8 text-center">Nuestros Servicios</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Service Card 1 -->
+                    <div class="bg-light p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                        <div class="text-primary text-3xl mb-4">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl mb-2">Anuncios Inmobiliarios</h3>
+                        <p class="text-gray mb-4">Publica tu propiedad en nuestro portal y llega a miles de compradores interesados.</p>
+                        <a href="servicios.html" class="text-primary font-medium hover:underline">Solicitar información</a>
+                    </div>
+                    
+                    <!-- Service Card 2 -->
+                    <div class="bg-light p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                        <div class="text-primary text-3xl mb-4">
+                            <i class="fas fa-bullhorn"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl mb-2">Campañas Digitales</h3>
+                        <p class="text-gray mb-4">Estrategias publicitarias en Google y Facebook para maximizar tu visibilidad.</p>
+                        <a href="servicios.html" class="text-primary font-medium hover:underline">Solicitar información</a>
+                    </div>
+                    
+                    <!-- Service Card 3 -->
+                    <div class="bg-light p-6 rounded-lg shadow-md hover:shadow-lg transition-shadow">
+                        <div class="text-primary text-3xl mb-4">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-xl mb-2">Revista Digital</h3>
+                        <p class="text-gray mb-4">Expón tu marca en la revista digital inmobiliaria más influyente de México.</p>
+                        <a href="revista-digital.html" class="text-primary font-medium hover:underline">Solicitar información</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Publicidad Destacada -->
+        <section class="py-12">
+            <div class="container mx-auto px-4">
+                <h2 class="font-heading font-bold text-3xl mb-8 text-center">Publicidad Destacada</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="advertising-carousel">
+                    <!-- Advertising Card 1 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Publicidad 1" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-heading font-bold text-lg">Campaña Premium</h3>
+                                <span class="bg-primary text-white text-xs px-2 py-1 rounded">Destacado</span>
+                            </div>
+                            <p class="text-gray mb-2">Maximiza la visibilidad de tu propiedad</p>
+                            <p class="font-bold text-lg mb-4">Posicionamiento exclusivo</p>
+                            <a href="espacio-publicitario.html" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">Ver detalles</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Advertising Card 2 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Publicidad 2" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-heading font-bold text-lg">Revista Digital</h3>
+                                <span class="bg-dark text-white text-xs px-2 py-1 rounded">Exclusivo</span>
+                            </div>
+                            <p class="text-gray mb-2">Expón tu marca en nuestra revista</p>
+                            <p class="font-bold text-lg mb-4">Alcance segmentado</p>
+                            <a href="revista-digital.html" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">Ver detalles</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Advertising Card 3 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Publicidad 3" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-4">
+                            <div class="flex justify-between items-start mb-2">
+                                <h3 class="font-heading font-bold text-lg">Campaña Digital</h3>
+                                <span class="bg-primary text-white text-xs px-2 py-1 rounded">Efectivo</span>
+                            </div>
+                            <p class="text-gray mb-2">Estrategias en Google y Facebook</p>
+                            <p class="font-bold text-lg mb-4">Resultados medibles</p>
+                            <a href="servicios.html" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">Ver detalles</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section class="py-12 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="font-heading font-bold text-3xl mb-8 text-center">Historias reales de éxito</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-light p-6 rounded-lg shadow-md">
+                        <p class="text-gray italic mb-4">"Con ellos mi departamento se vendió en 2 meses, superando todas mis expectativas."</p>
+                        <p class="font-medium">— Ana López, CDMX</p>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="bg-light p-6 rounded-lg shadow-md">
+                        <p class="text-gray italic mb-4">"La revista digital me dio más leads de los que esperaba, excelente servicio."</p>
+                        <p class="font-medium">— Broker en Guadalajara</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Final CTA Section -->
+        <section class="cta-full-width">
+            <div class="text-center">
+                <h2 class="font-heading font-bold text-3xl mb-4">¿Listo para dar más visibilidad a tu propiedad?</h2>
+                <p class="text-lg mb-8 max-w-3xl mx-auto">Contacta a nuestro equipo y descubre cómo podemos ayudarte a promover tu inmueble de manera efectiva.</p>
+                <a href="https://wa.me/5215551234567" target="_blank" class="bg-white text-primary px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors inline-flex items-center">
+                    <i class="fab fa-whatsapp mr-2"></i> Hablemos por WhatsApp
+                </a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <div id="footer-component"></div>
+    
+    <!-- WhatsApp CTA Floating Button -->
+    <div id="whatsapp-cta-component"></div>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    
+</body>
+</html>

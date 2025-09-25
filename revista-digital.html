@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revista Digital - Bienes Raíces México</title>
+    <meta name="description" content="Explora nuestra revista digital inmobiliaria con artículos, tendencias y noticias del sector inmobiliario en México.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Montserrat para títulos, Inter para texto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Configuración de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF5722',
+                        dark: '#000000',
+                        gray: '#4A4A4A',
+                        light: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-dark bg-light">
+    <!-- Header/Navbar -->
+    <div id="header-component"></div>
+    
+    <!-- Side Navigation (Desktop) -->
+    <div id="sidenav-component"></div>
+    
+    <!-- Main Content -->
+    <main class="pt-16 lg:pl-20">
+        <!-- Hero Section -->
+        <section class="py-8 md:py-12">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <!-- Left Column - Copy -->
+                    <div class="md:text-left md:ml-8">
+                        <h1 class="font-heading font-bold text-4xl md:text-5xl mb-4">Revista Digital Inmobiliaria</h1>
+                        <p class="text-gray text-lg mb-8 md:text-justify">El contenido más relevante del sector inmobiliario mexicano, con artículos exclusivos y análisis de expertos.</p>
+                        <div class="flex flex-col sm:flex-row gap-4 md:justify-start">
+                            <a href="#articulos-recientes" class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors text-center">Ver artículos</a>
+                            <a href="#anunciate-revista" class="border-2 border-dark text-dark px-6 py-3 rounded-md font-medium hover:bg-dark hover:text-light transition-colors text-center">Anunciar en revista</a>
+                        </div>
+                        
+                        <!-- Featured Orange Block -->
+                        <div class="mt-8 bg-primary text-white p-6 rounded-lg md:inline-block">
+                            <p class="text-xl font-bold">+50 ediciones publicadas con éxito</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column - Image -->
+                    <div class="order-first md:order-last">
+                        <img src="img/revista.avif" alt="Revista Digital Inmobiliaria" class="w-full h-[500px] md:h-[500px] object-contain rounded-lg shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Recent Articles Section -->
+        <section id="articulos-recientes" class="py-12">
+            <div class="container mx-auto px-4">
+                <h2 class="font-heading font-bold text-3xl mb-8 text-center">Artículos Recientes</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Article Card 1 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Tendencias inmobiliarias" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-6">
+                            <div class="text-gray text-sm mb-2">15 de mayo, 2023</div>
+                            <h3 class="font-heading font-bold text-xl mb-3">Tendencias inmobiliarias en México para 2023</h3>
+                            <p class="text-gray mb-4">Descubre las principales tendencias que están moldeando el mercado inmobiliario mexicano este año y cómo afectan a compradores y vendedores.</p>
+                            <a href="#" class="text-primary font-medium hover:underline inline-flex items-center">
+                                Leer completo <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Article Card 2 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Inversión en bienes raíces" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-6">
+                            <div class="text-gray text-sm mb-2">2 de mayo, 2023</div>
+                            <h3 class="font-heading font-bold text-xl mb-3">Guía para invertir en bienes raíces por primera vez</h3>
+                            <p class="text-gray mb-4">Todo lo que necesitas saber para hacer tu primera inversión inmobiliaria en México: desde la elección del propiedad hasta el financiamiento.</p>
+                            <a href="#" class="text-primary font-medium hover:underline inline-flex items-center">
+                                Leer completo <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Article Card 3 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Sostenibilidad en construcción" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-6">
+                            <div class="text-gray text-sm mb-2">25 de abril, 2023</div>
+                            <h3 class="font-heading font-bold text-xl mb-3">Sostenibilidad en la construcción: el futuro del sector</h3>
+                            <p class="text-gray mb-4">Cómo la sostenibilidad está transformando la industria de la construcción en México y las oportunidades que presenta para desarrolladores y compradores.</p>
+                            <a href="#" class="text-primary font-medium hover:underline inline-flex items-center">
+                                Leer completo <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Article Card 4 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Financiamiento inmobiliario" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-6">
+                            <div class="text-gray text-sm mb-2">18 de abril, 2023</div>
+                            <h3 class="font-heading font-bold text-xl mb-3">Opciones de financiamiento inmobiliario en 2023</h3>
+                            <p class="text-gray mb-4">Conoce las diferentes alternativas de financiamiento disponibles en el mercado mexicano para adquirir tu propiedad de manera segura y conveniente.</p>
+                            <a href="#" class="text-primary font-medium hover:underline inline-flex items-center">
+                                Leer completo <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Article Card 5 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Mercado de lujo" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-6">
+                            <div class="text-gray text-sm mb-2">10 de abril, 2023</div>
+                            <h3 class="font-heading font-bold text-xl mb-3">El mercado de lujo en México: ¿dónde invertir?</h3>
+                            <p class="text-gray mb-4">Análisis de las zonas de mayor crecimiento en el segmento de lujo en las principales ciudades de México y proyecciones para el próximo año.</p>
+                            <a href="#" class="text-primary font-medium hover:underline inline-flex items-center">
+                                Leer completo <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Article Card 6 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-48 bg-gray-200 overflow-hidden">
+                            <img src="https://via.placeholder.com/400x300" alt="Tecnología inmobiliaria" class="w-full h-full object-cover hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="p-6">
+                            <div class="text-gray text-sm mb-2">3 de abril, 2023</div>
+                            <h3 class="font-heading font-bold text-xl mb-3">PropTech: la tecnología que revoluciona el sector</h3>
+                            <p class="text-gray mb-4">Cómo las nuevas tecnologías están transformando la forma en que compramos, vendemos y gestionamos propiedades en México y el mundo.</p>
+                            <a href="#" class="text-primary font-medium hover:underline inline-flex items-center">
+                                Leer completo <i class="fas fa-arrow-right ml-2 text-sm"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Past Editions Section -->
+        <section class="py-12">
+            <div class="container mx-auto px-4">
+                <h2 class="font-heading font-bold text-3xl mb-8 text-center">Ediciones Anteriores</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Edition 1 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-64 bg-gray-200 flex items-center justify-center">
+                            <i class="fas fa-file-pdf text-5xl text-gray"></i>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-heading font-bold text-lg mb-2">Edición Marzo 2023</h3>
+                            <p class="text-gray text-sm mb-4">Especial: Inversión en Cancún y Riviera Maya</p>
+                            <a href="#" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">
+                                <i class="fas fa-download mr-2"></i> Descargar
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Edition 2 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-64 bg-gray-200 flex items-center justify-center">
+                            <i class="fas fa-file-pdf text-5xl text-gray"></i>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-heading font-bold text-lg mb-2">Edición Febrero 2023</h3>
+                            <p class="text-gray text-sm mb-4">Guía de financiamiento hipotecario</p>
+                            <a href="#" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">
+                                <i class="fas fa-download mr-2"></i> Descargar
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Edition 3 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-64 bg-gray-200 flex items-center justify-center">
+                            <i class="fas fa-file-pdf text-5xl text-gray"></i>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-heading font-bold text-lg mb-2">Edición Enero 2023</h3>
+                            <p class="text-gray text-sm mb-4">Tendencias y pronósticos 2023</p>
+                            <a href="#" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">
+                                <i class="fas fa-download mr-2"></i> Descargar
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Edition 4 -->
+                    <div class="bg-light rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow">
+                        <div class="h-64 bg-gray-200 flex items-center justify-center">
+                            <i class="fas fa-file-pdf text-5xl text-gray"></i>
+                        </div>
+                        <div class="p-4">
+                            <h3 class="font-heading font-bold text-lg mb-2">Edición Diciembre 2022</h3>
+                            <p class="text-gray text-sm mb-4">Balance del año y perspectivas</p>
+                            <a href="#" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">
+                                <i class="fas fa-download mr-2"></i> Descargar
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Subscribe Section -->
+        <section class="py-12 bg-gray-50">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="font-heading font-bold text-3xl mb-4">Suscríbete a nuestra revista</h2>
+                <p class="text-gray text-lg mb-8 max-w-2xl mx-auto">Recibe las nuevas ediciones directamente en tu correo y mantente informado sobre las últimas tendencias del sector inmobiliario.</p>
+                <form class="max-w-md mx-auto flex flex-col sm:flex-row gap-4">
+                    <input type="email" placeholder="Tu correo electrónico" class="flex-grow px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary">
+                    <button type="submit" class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors">
+                        Suscribirse
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Advertise Section -->
+    <section id="anunciate-revista" class="cta-full-width">
+        <div class="text-white text-center">
+            <h2 class="font-heading font-bold text-2xl md:text-3xl mb-4">Anúnciate en la Revista</h2>
+            <p class="text-lg mb-6 max-w-3xl mx-auto">Llega a miles de profesionales y compradores del sector inmobiliario a través de nuestra revista digital. Posiciona tu marca y genera leads de calidad.</p>
+            <a href="contacto.html" class="bg-dark text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors inline-flex items-center">
+                Solicitar información <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <div id="footer-component"></div>
+    
+    <!-- WhatsApp CTA Floating Button -->
+    <div id="whatsapp-cta-component"></div>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios - Bienes Raíces México</title>
+    <meta name="description" content="Descubre nuestros servicios publicitarios para promocionar tu propiedad en México. Anuncios inmobiliarios, campañas digitales y revista digital.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Montserrat para títulos, Inter para texto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Configuración de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF5722',
+                        dark: '#000000',
+                        gray: '#4A4A4A',
+                        light: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-dark bg-light">
+    <!-- Header/Navbar -->
+    <div id="header-component"></div>
+    
+    <!-- Side Navigation (Desktop Only) -->
+    <div id="sidenav-component"></div>
+    
+    <!-- Main Content -->
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="py-12 md:py-20 bg-gray-50">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="font-heading font-bold text-3xl md:text-4xl mb-4">Nuestros servicios publicitarios</h1>
+                <p class="text-gray max-w-2xl mx-auto">Ofrecemos soluciones integrales para promocionar tu propiedad y conectar con los compradores adecuados en todo México.</p>
+            </div>
+        </section>
+        
+        <!-- Services Section -->
+        <section class="py-12">
+            <div class="container mx-auto px-4">
+                <!-- Service 1: Publicación Fijada -->
+                <div class="mb-16">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="order-2 lg:order-1">
+                            <h2 class="font-heading font-bold text-3xl mb-4">Visibilidad máxima desde el primer momento</h2>
+                            <p class="text-gray mb-6">Mantén tu propiedad siempre en la parte superior de la lista y genera mayor interés entre compradores y agentes. Aumenta significativamente el alcance y destaca frente a la competencia.</p>
+                            <a href="#" class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors inline-flex items-center">
+                                Fija tu propiedad <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                        <div class="order-1 lg:order-2">
+                            <div class="bg-primary rounded-lg p-8 text-white text-center">
+                                <i class="fas fa-thumbtack text-5xl mb-4"></i>
+                                <h3 class="font-heading font-bold text-xl mb-2">Publicación Fijada</h3>
+                                <p>Destaca tu propiedad en la parte superior de nuestros listados</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 2: Revista Digital -->
+                <div class="mb-16">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <div class="bg-primary rounded-lg p-8 text-white text-center">
+                                <i class="fas fa-book-open text-5xl mb-4"></i>
+                                <h3 class="font-heading font-bold text-xl mb-2">Revista Digital</h3>
+                                <p>Expón tu marca en la revista digital inmobiliaria más influyente</p>
+                            </div>
+                        </div>
+                        <div>
+                            <h2 class="font-heading font-bold text-3xl mb-4">Expón tu marca en la revista digital inmobiliaria más influyente</h2>
+                            <p class="text-gray mb-6">Impacta a una audiencia segmentada, activa y en búsqueda constante de oportunidades. Complementa tu presencia con contenido de valor como blogs, entrevistas y directorios especializados.</p>
+                            <div class="flex flex-col sm:flex-row gap-4">
+                                <a href="revista-digital.html" class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors text-center">
+                                    Explorar Revista
+                                </a>
+                                <a href="contacto.html" class="border-2 border-dark text-dark px-6 py-3 rounded-md font-medium hover:bg-dark hover:text-light transition-colors text-center">
+                                    Anúnciate aquí
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 3: Campañas Publicitarias -->
+                <div class="mb-16">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div class="order-2 lg:order-1">
+                            <h2 class="font-heading font-bold text-3xl mb-4">Campañas digitales que generan resultados</h2>
+                            <p class="text-gray mb-6">Nuestro equipo diseña estrategias publicitarias que conectan con tu mercado ideal. Usamos segmentación inteligente y mensajes claros para garantizar más visibilidad, posicionamiento y ventas reales.</p>
+                            <a href="#" class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors inline-flex items-center">
+                                Solicita tu campaña <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                        <div class="order-1 lg:order-2">
+                            <div class="bg-primary rounded-lg p-8 text-white text-center">
+                                <i class="fas fa-bullhorn text-5xl mb-4"></i>
+                                <h3 class="font-heading font-bold text-xl mb-2">Campañas Publicitarias</h3>
+                                <p>Estrategias digitales personalizadas para maximizar tu alcance</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 4: Membresía Premium -->
+                <div>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <div class="bg-primary rounded-lg p-8 text-white text-center">
+                                <i class="fas fa-crown text-5xl mb-4"></i>
+                                <h3 class="font-heading font-bold text-xl mb-2">Membresía Premium</h3>
+                                <p>Eleva tu negocio con beneficios exclusivos y preferenciales</p>
+                            </div>
+                        </div>
+                        <div>
+                            <h2 class="font-heading font-bold text-3xl mb-4">Eleva tu negocio con Membresía Premium</h2>
+                            <p class="text-gray mb-6">Accede a herramientas exclusivas, exposición garantizada y oportunidades únicas dentro del sector inmobiliario mexicano. Una comunidad de alto nivel para estar siempre un paso adelante.</p>
+                            <ul class="text-gray mb-6 space-y-2">
+                                <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Mayor exposición en la revista digital</li>
+                                <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Beneficios en campañas</li>
+                                <li class="flex items-center"><i class="fas fa-check text-primary mr-2"></i> Acceso preferente a directorios</li>
+                            </ul>
+                            <a href="#" class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors inline-flex items-center">
+                                Hazte Premium <i class="fas fa-arrow-right ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- CTA Section -->
+        <section class="cta-full-width">
+            <div class="text-center">
+                <h2 class="font-heading font-bold text-3xl mb-4">¿Interesado en nuestros servicios?</h2>
+                <p class="text-lg mb-8 max-w-3xl mx-auto">Contacta a nuestro equipo y recibe una asesoría personalizada para promocionar tu propiedad.</p>
+                <a href="contacto.html" class="bg-white text-primary px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors inline-flex items-center">
+                    Contactar ahora <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <div id="footer-component"></div>
+    
+    <!-- WhatsApp CTA Floating Button -->
+    <div id="whatsapp-cta-component"></div>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espacio Publicitario - Bienes Raíces México</title>
+    <meta name="description" content="Anuncia tu marca en el punto de encuentro inmobiliario más importante de México. Conoce nuestros paquetes de visibilidad publicitaria.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Montserrat para títulos, Inter para texto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Configuración de Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF5722',
+                        dark: '#000000',
+                        gray: '#4A4A4A',
+                        light: '#FFFFFF',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Montserrat', 'sans-serif'],
+                    },
+                },
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-dark bg-light">
+    <!-- Header/Navbar -->
+    <div id="header-component"></div>
+    
+    <!-- Side Navigation (Desktop) -->
+    <div id="sidenav-component"></div>
+    
+    <!-- Main Content -->
+    <main class="pt-16 lg:pl-20">
+        <!-- Hero Section -->
+        <section class="py-12 md:py-20 bg-gray-50">
+            <div class="container mx-auto px-4 text-center">
+                <h1 class="font-heading font-bold text-3xl md:text-4xl mb-4">Tu marca, en el punto de encuentro inmobiliario</h1>
+                <p class="text-gray max-w-2xl mx-auto">Nuestros paquetes de visibilidad están diseñados para posicionar marcas frente a compradores e inversionistas.</p>
+            </div>
+        </section>
+        
+        <!-- Benefits Section -->
+        <section class="py-12">
+            <div class="container mx-auto px-4">
+                <div class="bg-light rounded-lg shadow-md p-8 max-w-4xl mx-auto">
+                    <h2 class="font-heading font-bold text-2xl mb-6 text-center">Beneficios de anunciar con nosotros</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="flex flex-col items-center text-center">
+                            <div class="bg-primary bg-opacity-10 p-3 rounded-full mb-4">
+                                <i class="fas fa-users text-primary text-xl"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg mb-2">Audiencia calificada</h3>
+                            <p class="text-gray">Accede a miles de compradores, inversionistas y profesionales del sector inmobiliario.</p>
+                        </div>
+                        
+                        <div class="flex flex-col items-center text-center">
+                            <div class="bg-primary bg-opacity-10 p-3 rounded-full mb-4">
+                                <i class="fas fa-chart-line text-primary text-xl"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg mb-2">Resultados medibles</h3>
+                            <p class="text-gray">Recibe informes detallados sobre el rendimiento de tus campañas y el retorno de inversión.</p>
+                        </div>
+                        
+                        <div class="flex flex-col items-center text-center">
+                            <div class="bg-primary bg-opacity-10 p-3 rounded-full mb-4">
+                                <i class="fas fa-bullhorn text-primary text-xl"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg mb-2">Posicionamiento estratégico</h3>
+                            <p class="text-gray">Destaca frente a la competencia y aumenta el reconocimiento de tu marca en el sector.</p>
+                        </div>
+                        
+                        <div class="flex flex-col items-center text-center">
+                            <div class="bg-primary bg-opacity-10 p-3 rounded-full mb-4">
+                                <i class="fas fa-handshake text-primary text-xl"></i>
+                            </div>
+                            <h3 class="font-heading font-bold text-lg mb-2">Asesoría personalizada</h3>
+                            <p class="text-gray">Nuestro equipo de expertos te acompañará en el diseño y ejecución de tu estrategia publicitaria.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Packages Section -->
+        <section class="py-12 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <h2 class="font-heading font-bold text-3xl mb-8 text-center">Paquetes de Visibilidad</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                    <!-- Basic Package -->
+                    <div class="bg-light rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow text-center">
+                        <div class="p-6 border-b border-gray-200">
+                            <h3 class="font-heading font-bold text-xl mb-2">Básico</h3>
+                            <p class="text-gray mb-4">Ideal para pequeñas empresas y agentes independientes</p>
+                            <p class="font-heading font-bold text-3xl mb-4">$5,000<span class="text-base font-normal text-gray">/mes</span></p>
+                        </div>
+                        <div class="p-6">
+                            <ul class="mb-6 space-y-3 text-center">
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Presencia en listados generales</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>1 propiedad destacada al mes</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Estadísticas básicas de visitas</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Soporte por correo electrónico</span>
+                                </li>
+                            </ul>
+                            <a href="#" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">
+                                Solicitar Cotización
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Premium Package -->
+                    <div class="bg-light rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow relative text-center">
+                        <div class="absolute top-0 left-0 right-0 bg-primary text-white text-center py-1 text-sm font-medium">
+                            MÁS POPULAR
+                        </div>
+                        <div class="p-6 border-b border-gray-200 mt-6">
+                            <h3 class="font-heading font-bold text-xl mb-2">Premium</h3>
+                            <p class="text-gray mb-4">Perfecto para agencias inmobiliarias consolidadas</p>
+                            <p class="font-heading font-bold text-3xl mb-4">$12,000<span class="text-base font-normal text-gray">/mes</span></p>
+                        </div>
+                        <div class="p-6">
+                            <ul class="mb-6 space-y-3 text-center">
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Todo lo del plan Básico</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>3 propiedades destacadas al mes</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Presencia en newsletters mensuales</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Anuncios en redes sociales</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Estadísticas avanzadas y reportes</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Soporte prioritario por teléfono</span>
+                                </li>
+                            </ul>
+                            <a href="#" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">
+                                Solicitar Cotización
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Elite Package -->
+                    <div class="bg-light rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow text-center">
+                        <div class="p-6 border-b border-gray-200">
+                            <h3 class="font-heading font-bold text-xl mb-2">Elite</h3>
+                            <p class="text-gray mb-4">Para desarrolladores y marcas de lujo</p>
+                            <p class="font-heading font-bold text-3xl mb-4">$25,000<span class="text-base font-normal text-gray">/mes</span></p>
+                        </div>
+                        <div class="p-6">
+                            <ul class="mb-6 space-y-3 text-center">
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Todo lo del plan Premium</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Propiedades siempre en la cima</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Artículo destacado en revista digital</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Campañas publicitarias personalizadas</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Eventos exclusivos y networking</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Asesoría de estrategia mensual</span>
+                                </li>
+                                <li class="flex items-center justify-center">
+                                    <i class="fas fa-check text-primary mt-1 mr-3"></i>
+                                    <span>Gerente de cuenta dedicado</span>
+                                </li>
+                            </ul>
+                            <a href="#" class="block w-full bg-primary text-white text-center py-2 rounded-md font-medium hover:bg-opacity-90 transition-colors">
+                                Solicitar Cotización
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonials Section -->
+        <section class="py-12">
+            <div class="container mx-auto px-4">
+                <h2 class="font-heading font-bold text-3xl mb-8 text-center">Marcas que confían en nosotros</h2>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-light rounded-lg shadow-md p-6 text-center">
+                        <div class="flex flex-col items-center mb-4">
+                            <div class="bg-gray-200 rounded-full w-12 h-12 flex items-center justify-center mb-3">
+                                <i class="fas fa-building text-gray"></i>
+                            </div>
+                            <h3 class="font-heading font-bold">Desarrollos Urbanos S.A.</h3>
+                            <p class="text-sm text-gray">Desarrolladora inmobiliaria</p>
+                        </div>
+                        <p class="text-gray italic">"Gracias a su plataforma, logramos vender el 80% de nuestras unidades en menos de 6 meses, superando todas nuestras expectativas."</p>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="bg-light rounded-lg shadow-md p-6 text-center">
+                        <div class="flex flex-col items-center mb-4">
+                            <div class="bg-gray-200 rounded-full w-12 h-12 flex items-center justify-center mb-3">
+                                <i class="fas fa-home text-gray"></i>
+                            </div>
+                            <h3 class="font-heading font-bold">Inmobiliaria del Valle</h3>
+                            <p class="text-sm text-gray">Agencia inmobiliaria</p>
+                        </div>
+                        <p class="text-gray italic">"El plan Premium nos ha dado una visibilidad increíble. Hemos incrementado nuestras ventas en un 60% desde que comenzamos a anunciar con ellos."</p>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="bg-light rounded-lg shadow-md p-6 text-center">
+                        <div class="flex flex-col items-center mb-4">
+                            <div class="bg-gray-200 rounded-full w-12 h-12 flex items-center justify-center mb-3">
+                                <i class="fas fa-paint-roller text-gray"></i>
+                            </div>
+                            <h3 class="font-heading font-bold">Diseño & Espacios</h3>
+                            <p class="text-sm text-gray">Diseño de interiores</p>
+                        </div>
+                        <p class="text-gray italic">"Como proveedor de servicios para el sector, su plataforma nos ha conectado con clientes de alto valor que de otra forma nos sería difícil alcanzar."</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- CTA Section -->
+    <section class="cta-full-width">
+        <div class="text-white text-center">
+            <h2 class="font-heading font-bold text-3xl mb-4">¿Listo para potenciar tu marca?</h2>
+            <p class="text-lg mb-8 max-w-3xl mx-auto">Contacta a nuestro equipo comercial y recibe una propuesta personalizada según tus necesidades y objetivos.</p>
+            <a href="contacto.html" class="bg-white text-primary px-6 py-3 rounded-md font-medium hover:bg-opacity-90 transition-colors inline-flex items-center">
+                Contactar ahora <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <div id="footer-component"></div>
+    
+    <!-- WhatsApp CTA Floating Button -->
+    <div id="whatsapp-cta-component"></div>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    
+</body>
+</html>
